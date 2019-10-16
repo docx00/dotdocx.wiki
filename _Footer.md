@@ -1,0 +1,1 @@
+Dotdocx is meant to connect friends who can't meet in real life to watch anime, movies and other stuff in real life together. This software is not designed with piracy in mind, it is designed to connect friends.
